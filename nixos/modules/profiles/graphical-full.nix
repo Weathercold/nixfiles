@@ -73,6 +73,7 @@ in
         anki-wayland
         aseprite
         ayugram-desktop
+        decibels
         ffmpeg
         gh
         git-absorb
@@ -93,6 +94,7 @@ in
         obsidian
         proton-pass
         proton-vpn
+        showtime
         skills
         taisei
         tenacity
@@ -106,6 +108,7 @@ in
         wev
         wl-clipboard-rs
         xeyes
+        yt-dlp
         ytmdesktop
         zotero
       ];
