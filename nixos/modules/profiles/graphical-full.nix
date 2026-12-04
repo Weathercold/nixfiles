@@ -83,10 +83,10 @@ in
         hyperfine
         inkscape
         inotify-tools
-        jetbrains.idea
+        intellij-idea
         kooha
         libreoffice-qt
-        # lutris
+        lutris
         minefair
         nautilus
         nudoku
