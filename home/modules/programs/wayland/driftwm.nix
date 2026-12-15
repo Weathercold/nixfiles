@@ -12,12 +12,6 @@ in
 
 {
   options.abszero.programs.driftwm.enable = mkEnableOption "infinite canvas wayland compositor";
-  options.wayland.windowManager.driftwm.systemd.variables =
-    with lib;
-    mkOption {
-      type = types.listOf types.str;
-      default = [ ];
-    };
 
   config = mkIf cfg.enable {
     xdg.portal.config.driftwm = {
