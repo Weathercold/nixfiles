@@ -48,6 +48,11 @@ in
           speed_max = 4;
         };
 
+        canvas = {
+          size = "windows";
+          void = false;
+        };
+
         zoom.reset_on_activation = false;
 
         bindings.disable_defaults = [
